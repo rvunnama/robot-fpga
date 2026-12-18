@@ -18,7 +18,7 @@ robot-fpga/
 │   ├── encoder_if.sv        32-bit signed count + registers (one encoder)
 │   ├── encoders_top.sv      two encoders on one register bus
 │   └── tb_encoder_if.sv     testbench
-└── pwm/
+└── pwm-side/
     ├── pwm_gen.sv           signed-duty PWM core
     ├── motor_pwm_if.sv      registers + safety watchdog (one motor)
     ├── motors_top.sv        two motors on one register bus
