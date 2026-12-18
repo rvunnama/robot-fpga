@@ -1,0 +1,47 @@
+# --- Vivado / Xilinx ---
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.srcs/sources_1/bd/*/hdl/
+*.srcs/sources_1/bd/*/ip/
+*.xpr.bak
+webtalk*
+vivado*.backup.*
+hs_err_pid*
+
+# --- Simulation output ---
+*.vcd
+*.fst
+*.wdb
+*.vvp
+*_tb
+*.out
+work/
+transcript
+modelsim.ini
+xsim.dir/
+xelab.*
+xvlog.*
+xsim.*
+
+# --- Synthesis outputs (keep only if you want to share bitstreams) ---
+*.bit
+*.bin
+*.dcp
+*.ltx
+
+# --- Editors / OS ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
